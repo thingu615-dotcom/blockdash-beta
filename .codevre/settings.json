@@ -1,0 +1,8 @@
+{
+  // Workspace settings for this project. They override your User settings,
+  // key by key. Change them from Settings (Ctrl+,) → Workspace.
+  "vre.preview.autoRun": true,
+  "vre.settings.root": "",
+  "vre.settings.Wait": 100,
+  "vre.settings.ignoreFiles": []
+}

@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "q5": "^4.10.1",
+    "q5play": "^4.6.1"
+  }
+}
+{
+  "name": "sketch.js",
+  "type": "module",
+}
